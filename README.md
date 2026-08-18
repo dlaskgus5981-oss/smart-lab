@@ -42,3 +42,9 @@ PIR 센서와 Arduino Uno, Servo Motor를 이용한 스마트 랩실 프로토�
 ## 회로 구성
 
 ![Smart Lab Circuit](docs/circuit.png)
+
+
+## PIR 센서
+
+PIR 센서는 사람의 움직임에 따른 적외선 변화를 감지합니다.
+움직임이 감지되면 Arduino의 D2 핀으로 HIGH 신호를 전달합니다.
